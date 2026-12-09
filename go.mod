@@ -2,7 +2,7 @@ module github.com/its-the-vibe/cpcommit
 
 go 1.27.5
 
-require github.com/microsoft/copilot-sdk/go/v2 v2.0.9
+require github.com/microsoft/copilot-sdk/go/v2 v2.0.10
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
